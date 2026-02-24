@@ -1,13 +1,12 @@
 # PriorityFlow - Gestão Inteligente de Tarefas
 
-O **PriorityFlow** é um sistema de organização de rotinas desenvolvido para resolver a alta demanda de tarefas no **LabMaker (IFB)**. Ele utiliza a Matriz de Eisenhower para classificar automaticamente o que é urgente e importante.
+O **PriorityFlow** é um sistema de organização de rotinas que desenvolvi para resolver a alta demanda de tarefas no **LabMaker (IFB)**. Ele utiliza a Matriz de Eisenhower para classificar automaticamente o que é urgente e importante.
 
-## 🛠 Tecnologias Utilizadas (Requisitos Edital 12/2026)
-- [cite_start]**Backend:** Python e Django [cite: 24, 25]
-- [cite_start]**Banco de Dados:** PostgreSQL [cite: 26]
-- [cite_start]**Frontend:** HTML5, CSS3 e JavaScript (ES6+) [cite: 29, 30, 31]
-- [cite_start]**Infraestrutura:** Docker e Docker Compose [cite: 33]
-- [cite_start]**Sistema Operacional de Desenvolvimento:** Linux (Ubuntu/WSL2) [cite: 34]
+## 🛠 Tecnologias Utilizadas
+- **Backend:** Python e Django
+- **Banco de Dados:** PostgreSQL
+- **Frontend:** HTML5, CSS3 e JavaScript (ES6+)
+- **Infraestrutura:** Docker e Docker Compose
 
 ## 🚀 Como Rodar o Projeto
 Este projeto foi totalmente conteinerizado com Docker para garantir a paridade de ambiente.
