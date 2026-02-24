@@ -1,0 +1,36 @@
+{% load static %} <!DOCTYPE html>
+<html>
+<head>
+    <title>Priorizador de Tarefas</title>
+    <link rel="stylesheet" href="{% static 'tasks/style.css' %}">
+</head>
+<body>
+    <main>
+        {% csrf_token %}
+        <h1>Minhas Tarefas do Dia</h1>
+        <div id="head">
+            <input type="text" id="taskInput" placeholder="Digite sua tarefa...">
+            <select id="importanceSelect">
+                <option value="not-important">Não Importante</option>
+                <option value="important">Importante</option>
+            </select>
+            <select id="urgencySelect">
+                <option value="not-urgent">Não Urgente</option>
+                <option value="urgent">Urgente</option>
+            </select>
+            <button onclick="addTask()">Adicionar Tarefa +</button>
+        </div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Importância</th>
+                    <th>Tarefa</th>
+                </tr>
+            </thead>
+            <tbody id="taskTableBody">
+            </tbody>
+        </table>
+    </main>
+    <script src="{% static 'tasks/script.js' %}"></script>
+</body>
+</html>
