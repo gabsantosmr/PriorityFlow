@@ -23,6 +23,9 @@ Este projeto foi totalmente conteinerizado com Docker para garantir a paridade d
 O sistema automatiza a classificação em 4 níveis:
 
 P1: Urgente e Importante (Fazer agora)
+
 P2: Importante mas Não Urgente (Agendar)
+
 P3: Urgente mas Não Importante (Delegar)
+
 P4: Nem Urgente nem Importante (Eliminar)
