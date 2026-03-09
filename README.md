@@ -12,7 +12,7 @@ O **PriorityFlow** é um sistema de organização de rotinas que desenvolvi para
 Este projeto foi totalmente conteinerizado com Docker para garantir a paridade de ambiente.
 
 1. Certifique-se de ter o Docker instalado.
-2. Clone o repositório: `git clone https://github.com/seu-usuario/PriorityFlow.git`
+2. Clone o repositório: `git clone https://github.com/gabsantosmr/PriorityFlow.git`
 3. Na pasta do projeto, execute:
    ```bash
    docker-compose up --build
